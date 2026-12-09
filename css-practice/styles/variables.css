@@ -1,0 +1,63 @@
+/* ==========================================================================
+   CSS Variables & Light/Dark Theme Switching
+   App: Sireesha Studio
+   ========================================================================== */
+
+:root {
+  --bg-page: #f5f7fb;
+  --bg-surface: #ffffff;
+  --bg-surface-alt: #edf2f9;
+  --bg-glass: rgba(255, 255, 255, 0.8);
+
+  --text-primary: #111827;
+  --text-secondary: #4b5563;
+  --text-muted: #6b7280;
+
+  --brand-primary: #4f46e5;
+  --brand-secondary: #06b6d4;
+  --brand-accent: #ec4899;
+  --brand-success: #10b981;
+  --brand-warning: #f59e0b;
+
+  --border-color: rgba(17, 24, 39, 0.1);
+  --shadow-sm: 0 2px 8px rgba(17, 24, 39, 0.06);
+  --shadow-md: 0 10px 28px rgba(17, 24, 39, 0.09);
+  --shadow-lg: 0 20px 44px rgba(79, 70, 229, 0.18);
+
+  --font-sans: "Segoe UI", system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+
+  --radius-sm: 10px;
+  --radius-md: 16px;
+  --radius-lg: 24px;
+  --radius-pill: 999px;
+
+  --space-xs: 0.5rem;
+  --space-sm: 0.9rem;
+  --space-md: 1.5rem;
+  --space-lg: 2.75rem;
+  --space-xl: 4.25rem;
+
+  --transition-fast: 180ms ease;
+  --transition-smooth: 320ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+/* Pure-CSS Dark Theme using :has() on the toggle checkbox */
+body:has(#theme-toggle:checked) {
+  --bg-page: #0b1020;
+  --bg-surface: #131b31;
+  --bg-surface-alt: #1a2442;
+  --bg-glass: rgba(19, 27, 49, 0.84);
+
+  --text-primary: #f8fafc;
+  --text-secondary: #cbd5e1;
+  --text-muted: #94a3b8;
+
+  --brand-primary: #818cf8;
+  --brand-secondary: #22d3ee;
+  --brand-accent: #f472b6;
+
+  --border-color: rgba(248, 250, 252, 0.12);
+  --shadow-sm: 0 2px 10px rgba(0, 0, 0, 0.35);
+  --shadow-md: 0 12px 30px rgba(0, 0, 0, 0.45);
+  --shadow-lg: 0 20px 50px rgba(99, 102, 241, 0.25);
+}

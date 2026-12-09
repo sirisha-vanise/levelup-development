@@ -1,0 +1,157 @@
+/* ==========================================================================
+   Element Selectors, Box Model, Typography & Attribute Selectors
+   Portfolio: Sireesha — Software Engineer
+   ========================================================================== */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+  font-size: 16px;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: var(--bg-page);
+  background-image:
+    radial-gradient(circle at 12% 8%, rgba(79, 70, 229, 0.1), transparent 38%),
+    radial-gradient(circle at 88% 18%, rgba(6, 182, 212, 0.1), transparent 36%);
+  color: var(--text-primary);
+  line-height: 1.65;
+  min-height: 100vh;
+  transition:
+    background-color var(--transition-smooth),
+    color var(--transition-smooth);
+}
+
+h1,
+h2,
+h3,
+h4 {
+  line-height: 1.2;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  color: var(--text-primary);
+}
+
+h1 {
+  font-size: clamp(2rem, 4.2vw, 3.25rem);
+}
+
+h2 {
+  font-size: clamp(1.5rem, 2.6vw, 2.1rem);
+  margin-bottom: var(--space-xs);
+}
+
+h3 {
+  font-size: 1.15rem;
+  margin-bottom: 0.4rem;
+}
+
+p {
+  color: var(--text-secondary);
+}
+
+a {
+  color: var(--brand-primary);
+  text-decoration: none;
+  transition: color var(--transition-fast);
+}
+
+a:hover {
+  color: var(--brand-accent);
+}
+
+ul {
+  list-style: none;
+}
+
+input,
+textarea,
+button {
+  font: inherit;
+  color: inherit;
+}
+
+::selection {
+  background-color: var(--brand-primary);
+  color: #ffffff;
+}
+
+:focus-visible {
+  outline: 3px solid var(--brand-secondary);
+  outline-offset: 3px;
+}
+
+.intro-copy::first-letter {
+  font-size: 2.25rem;
+  font-weight: 800;
+  float: left;
+  line-height: 1;
+  margin-right: 0.45rem;
+  color: var(--brand-primary);
+}
+
+/* Attribute Selectors */
+a[href^="#"] {
+  font-weight: 600;
+}
+
+[data-category="frontend"] {
+  border-top: 3px solid var(--brand-primary);
+}
+
+[data-category="tooling"] {
+  border-top: 3px solid var(--brand-secondary);
+}
+
+[data-category="fullstack"] {
+  border-top: 3px solid var(--brand-accent);
+}
+
+/* Sticky Glass Navigation */
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: var(--bg-glass);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-bottom: 1px solid var(--border-color);
+}
+
+.container {
+  width: min(1120px, 92%);
+  margin-inline: auto;
+}
+
+.section {
+  padding-block: var(--space-lg);
+}
+
+.section-header {
+  margin-bottom: var(--space-md);
+}
+
+.section-header p {
+  max-width: 64ch;
+}
+
+/* ID Selectors */
+#hero {
+  padding-top: var(--space-lg);
+}
+
+#site-footer {
+  border-top: 1px solid var(--border-color);
+  margin-top: var(--space-xl);
+  padding-block: var(--space-md);
+  color: var(--text-muted);
+  font-size: 0.92rem;
+}

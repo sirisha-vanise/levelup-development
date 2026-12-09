@@ -1,0 +1,177 @@
+/* ==========================================================================
+   Flexbox, CSS Grid & Responsive Media Queries
+   ========================================================================== */
+
+/* --- FLEXBOX: Sticky Navbar --- */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1rem;
+  padding-block: 0.9rem;
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1.35rem;
+}
+
+.nav-actions {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+/* --- FLEXBOX: Hero Section --- */
+.hero-flex {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: var(--space-lg);
+}
+
+.hero-copy {
+  flex: 1 1 400px;
+}
+
+.hero-copy > * + * {
+  margin-top: var(--space-sm);
+}
+
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.85rem;
+  padding-top: 0.35rem;
+}
+
+.hero-visual {
+  flex: 0 1 310px;
+  display: flex;
+  justify-content: center;
+}
+
+.hero-quick-info {
+  display: flex;
+  justify-content: space-between;
+  gap: 0.75rem;
+  margin-top: 1.15rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--border-color);
+}
+
+.hero-quick-info > div {
+  flex: 1;
+  text-align: center;
+}
+
+.hero-quick-info strong {
+  display: block;
+  font-size: 1rem;
+  color: var(--text-primary);
+}
+
+.hero-quick-info span {
+  font-size: 0.78rem;
+  color: var(--text-muted);
+}
+
+/* --- FLEXBOX: Role Header, Tags, Form Rows & Footer --- */
+.role-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+.tag-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+  margin-top: 0.9rem;
+}
+
+.form-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.footer-flex {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+/* --- CSS GRID: Skills Layout (grid-template-areas) --- */
+.skills-board {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  grid-template-areas:
+    "core     frontend"
+    "core     tooling";
+  gap: var(--space-md);
+}
+
+.area-core {
+  grid-area: core;
+}
+
+.area-frontend {
+  grid-area: frontend;
+}
+
+.area-tooling {
+  grid-area: tooling;
+}
+
+/* --- CSS GRID: Auto-Fit Responsive Projects & Experience --- */
+.projects-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+  gap: var(--space-md);
+}
+
+.experience-grid {
+  display: grid;
+  grid-template-columns: 1.6fr 1fr;
+  gap: var(--space-md);
+  align-items: start;
+}
+
+.contact-grid {
+  display: grid;
+  grid-template-columns: 1fr 1.35fr;
+  gap: var(--space-md);
+  align-items: start;
+}
+
+/* --- Responsive Breakpoints --- */
+@media (max-width: 900px) {
+  .skills-board {
+    grid-template-columns: 1fr;
+    grid-template-areas:
+      "core"
+      "frontend"
+      "tooling";
+  }
+
+  .experience-grid,
+  .contact-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 640px) {
+  .navbar {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}

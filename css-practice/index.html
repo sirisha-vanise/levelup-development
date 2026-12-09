@@ -1,0 +1,404 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sireesha — Software Engineer Portfolio</title>
+    <link rel="stylesheet" href="styles/variables.css" />
+    <link rel="stylesheet" href="styles/base.css" />
+    <link rel="stylesheet" href="styles/components.css" />
+    <link rel="stylesheet" href="styles/layouts.css" />
+    <link rel="stylesheet" href="styles/animations.css" />
+  </head>
+  <body>
+    <input
+      type="checkbox"
+      id="theme-toggle"
+      class="theme-checkbox"
+      aria-label="Toggle dark mode"
+    />
+
+    <!-- ==================== Sticky Navigation ==================== -->
+    <header class="site-header">
+      <div class="container navbar">
+        <a href="#hero" class="brand">
+          <span class="brand-mark" aria-hidden="true">S</span>
+          <span>Sireesha</span>
+        </a>
+
+        <nav aria-label="Primary navigation">
+          <ul class="nav-links">
+            <li><a href="#experience">Experience</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </nav>
+
+        <div class="nav-actions">
+          <label for="theme-toggle" class="theme-switch" title="Switch Light or Dark Mode">
+            Mode
+          </label>
+          <a href="#contact" class="btn btn-primary">Contact Me</a>
+        </div>
+      </div>
+    </header>
+
+    <main class="container">
+      <!-- ==================== Hero / About ==================== -->
+      <section id="hero" class="section">
+        <div class="hero-flex">
+          <div class="hero-copy">
+            <span class="status-pill">
+              <span class="pulse-dot" aria-hidden="true"></span>
+              Software Engineer &bull; EPAM Systems
+            </span>
+            <h1>
+              Hi, I'm
+              <span class="gradient-text animate-gradient-text">Sireesha</span>
+            </h1>
+            <p class="intro-copy">
+              Software Engineer focused on building clean, responsive, and
+              high-performance web applications. Experienced in modern JavaScript,
+              TypeScript, Angular/React UI engineering, CSS architecture, and
+              frontend build tooling like webpack.
+            </p>
+            <div class="hero-actions">
+              <a href="#projects" class="btn btn-primary">View Projects</a>
+              <a href="#experience" class="btn btn-outline">EPAM Experience</a>
+            </div>
+          </div>
+
+          <div class="hero-visual">
+            <aside class="profile-card" aria-label="Sireesha profile summary">
+              <div class="avatar-ring">
+                <div class="avatar-core">S</div>
+              </div>
+              <h3>Sireesha</h3>
+              <p>Software Engineer</p>
+
+              <div class="hero-quick-info">
+                <div>
+                  <strong>EPAM</strong>
+                  <span>Company</span>
+                </div>
+                <div>
+                  <strong>Frontend</strong>
+                  <span>Core Focus</span>
+                </div>
+                <div>
+                  <strong>Web</strong>
+                  <span>UI &amp; Tooling</span>
+                </div>
+              </div>
+            </aside>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== Experience (EPAM Systems) ==================== -->
+      <section id="experience" class="section">
+        <header class="section-header">
+          <h2>Work Experience</h2>
+          <p>Professional software engineering experience building enterprise web solutions.</p>
+        </header>
+
+        <div class="experience-grid">
+          <article class="card card-featured">
+            <div class="role-header">
+              <div>
+                <h3>Software Engineer &mdash; EPAM Systems</h3>
+                <small>Enterprise Web &amp; Frontend Engineering</small>
+              </div>
+              <span class="tag">Current Role</span>
+            </div>
+
+            <p class="role-summary">
+              Contributing to scalable web applications, reusable UI component
+              systems, and build optimization across agile product teams.
+            </p>
+
+            <ul class="highlight-list">
+              <li>
+                Built responsive, accessible user interfaces using HTML5, CSS3
+                (Flexbox, Grid, custom properties), and modern JavaScript/TypeScript.
+              </li>
+              <li>
+                Collaborated in cross-functional agile squads on feature delivery,
+                code reviews, and unit testing with Jest.
+              </li>
+              <li>
+                Improved frontend bundle quality and asset optimization workflows
+                using webpack and modern build tooling.
+              </li>
+              <li class="muted-item">
+                Partnered with UX designers and backend engineers to deliver
+                production-ready releases.
+              </li>
+            </ul>
+
+            <div class="tag-row">
+              <span class="tag">JavaScript</span>
+              <span class="tag">TypeScript</span>
+              <span class="tag">HTML5 &amp; CSS3</span>
+              <span class="tag">Webpack</span>
+              <span class="tag">Git</span>
+            </div>
+          </article>
+
+          <aside class="card">
+            <h3>Engineering Focus</h3>
+            <p style="margin-top: 0.45rem">
+              Key areas Sireesha drives in day-to-day delivery at EPAM Systems:
+            </p>
+            <div class="tag-row">
+              <span class="tag">Clean UI Architecture</span>
+              <span class="tag">Responsive Design</span>
+              <span class="tag">Performance Tuning</span>
+              <span class="tag">Code Quality</span>
+              <span class="tag">Accessibility</span>
+              <span class="tag">Agile Delivery</span>
+            </div>
+          </aside>
+        </div>
+      </section>
+
+      <!-- ==================== Technical Skills ==================== -->
+      <section id="skills" class="section">
+        <header class="section-header">
+          <h2>Technical Skills</h2>
+          <p>Core technologies, UI engineering skills, and developer tooling.</p>
+        </header>
+
+        <div class="skills-board">
+          <article class="card area-core">
+            <h3>Core Engineering Proficiency</h3>
+
+            <div class="skill-row">
+              <div class="skill-label">
+                <span>HTML5 &amp; Modern CSS (Flexbox, Grid, Animations)</span>
+                <span>92%</span>
+              </div>
+              <div class="skill-track">
+                <div class="skill-fill" style="--target-width: 92%"></div>
+              </div>
+            </div>
+
+            <div class="skill-row">
+              <div class="skill-label">
+                <span>JavaScript (ES6+) &amp; TypeScript</span>
+                <span>88%</span>
+              </div>
+              <div class="skill-track">
+                <div class="skill-fill" style="--target-width: 88%"></div>
+              </div>
+            </div>
+
+            <div class="skill-row">
+              <div class="skill-label">
+                <span>Component Frameworks (Angular / React)</span>
+                <span>85%</span>
+              </div>
+              <div class="skill-track">
+                <div class="skill-fill" style="--target-width: 85%"></div>
+              </div>
+            </div>
+
+            <div class="skill-row">
+              <div class="skill-label">
+                <span>Build Tooling &amp; Optimization (Webpack, Jest)</span>
+                <span>82%</span>
+              </div>
+              <div class="skill-track">
+                <div class="skill-fill" style="--target-width: 82%"></div>
+              </div>
+            </div>
+          </article>
+
+          <article class="card area-frontend">
+            <h3>Frontend &amp; Styling</h3>
+            <div class="tag-row">
+              <span class="tag">Semantic HTML5</span>
+              <span class="tag">CSS Variables</span>
+              <span class="tag">Flexbox</span>
+              <span class="tag">CSS Grid</span>
+              <span class="tag">Animations</span>
+              <span class="tag">Responsive UI</span>
+            </div>
+          </article>
+
+          <article class="card area-tooling">
+            <h3>Tools &amp; Workflow</h3>
+            <div class="tag-row">
+              <span class="tag">Webpack 5</span>
+              <span class="tag">Git &amp; GitHub</span>
+              <span class="tag">Node.js / npm</span>
+              <span class="tag">Jest Testing</span>
+              <span class="tag">ESLint &amp; Prettier</span>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- ==================== Projects (Pure-CSS Filter + 3D Flip) ==================== -->
+      <section id="projects" class="section">
+        <header class="section-header">
+          <h2>Projects</h2>
+          <p>Selected frontend applications and build-tooling projects.</p>
+        </header>
+
+        <div class="project-filter">
+          <input type="radio" name="project-tab" id="filter-all" checked />
+          <input type="radio" name="project-tab" id="filter-frontend" />
+          <input type="radio" name="project-tab" id="filter-tooling" />
+
+          <div class="filter-bar" role="tablist" aria-label="Filter projects">
+            <label for="filter-all">All Projects</label>
+            <label for="filter-frontend">Frontend UI</label>
+            <label for="filter-tooling">Build &amp; Tooling</label>
+          </div>
+
+          <div class="projects-grid">
+            <article class="card card-featured" data-category="frontend">
+              <h3>E-Commerce Storefront UI</h3>
+              <p>
+                Responsive product catalog, cart management, and accessible
+                checkout layout designed with modular CSS Grid and Flexbox.
+              </p>
+              <div class="tag-row">
+                <span class="tag">Angular / React</span>
+                <span class="tag">CSS Grid</span>
+                <span class="tag">Responsive</span>
+              </div>
+            </article>
+
+            <article class="card" data-category="tooling">
+              <h3>Webpack Asset Minimizer Lab</h3>
+              <p>
+                Configured and explored webpack 5 asset optimization workflows
+                with <code>minimizer-webpack-plugin</code>, Terser, and parallel
+                build stages.
+              </p>
+              <div class="tag-row">
+                <span class="tag">Webpack 5</span>
+                <span class="tag">Node.js</span>
+                <span class="tag">Terser</span>
+              </div>
+            </article>
+
+            <article class="card" data-category="frontend">
+              <h3>Task &amp; Team Dashboard</h3>
+              <p>
+                Interactive workspace interface with dark/light theming, animated
+                progress indicators, and structured status boards.
+              </p>
+              <div class="tag-row">
+                <span class="tag">TypeScript</span>
+                <span class="tag">CSS Variables</span>
+                <span class="tag">Flexbox</span>
+              </div>
+            </article>
+
+            <div class="flip-scene" data-category="frontend" tabindex="0">
+              <div class="flip-card">
+                <div class="flip-face flip-front">
+                  <span class="tag">Hover / Focus</span>
+                  <h3 style="margin-top: 0.65rem">CSS Concept Portfolio</h3>
+                  <p>Pure HTML + CSS architecture with zero JavaScript.</p>
+                </div>
+                <div class="flip-face flip-back">
+                  <h3>Under the Hood</h3>
+                  <p>
+                    Built with Flexbox, Grid areas, custom properties,
+                    combinators, and keyframe animations.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== Contact ==================== -->
+      <section id="contact" class="section">
+        <header class="section-header">
+          <h2>Get in Touch</h2>
+          <p>Connect with Sireesha for software engineering opportunities or collaborations.</p>
+        </header>
+
+        <div class="contact-grid">
+          <aside class="card">
+            <h3>Contact Details</h3>
+            <p style="margin-top: 0.5rem">
+              Software Engineer at EPAM Systems, passionate about frontend
+              architecture, UI craft, and modern web tooling.
+            </p>
+            <div class="tag-row">
+              <a class="tag" href="mailto:vaniseshirisha1717@gmail.com">
+                vaniseshirisha1717@gmail.com
+              </a>
+              <a
+                class="tag"
+                href="https://github.com/sirisha-vanise"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                github.com/sirisha-vanise
+              </a>
+            </div>
+          </aside>
+
+          <form class="card contact-form" action="#contact">
+            <div class="form-row">
+              <div class="form-field">
+                <label for="sender-name">Name</label>
+                <input
+                  type="text"
+                  id="sender-name"
+                  name="name"
+                  placeholder="Your name"
+                  required
+                />
+              </div>
+              <div class="form-field">
+                <label for="sender-email">Email</label>
+                <input
+                  type="email"
+                  id="sender-email"
+                  name="email"
+                  placeholder="you@example.com"
+                  required
+                />
+              </div>
+            </div>
+
+            <div class="form-field">
+              <label for="sender-message">Message</label>
+              <textarea
+                id="sender-message"
+                name="message"
+                rows="3"
+                placeholder="Write a message for Sireesha..."
+                required
+              ></textarea>
+            </div>
+
+            <div>
+              <button type="submit" class="btn btn-primary">Send Message</button>
+            </div>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer id="site-footer" class="container footer-flex">
+      <span>&copy; 2026 <strong>Sireesha</strong> &mdash; Software Engineer Portfolio</span>
+      <div class="nav-links">
+        <a href="#hero">Top</a>
+        <a href="#experience">Experience</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+      </div>
+    </footer>
+  </body>
+</html>
