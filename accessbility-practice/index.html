@@ -1,0 +1,330 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sireesha Academy — Frontend Engineering Workshops</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="#main-content" class="brand">
+          <span class="brand-badge" aria-hidden="true">S</span>
+          <span>Sireesha Academy</span>
+        </a>
+
+        <nav aria-label="Primary navigation">
+          <ul class="nav-list">
+            <li><a href="#schedule" aria-current="page">Schedule</a></li>
+            <li><a href="#faq">FAQ</a></li>
+            <li><a href="#register">Register</a></li>
+          </ul>
+        </nav>
+
+        <div class="header-actions">
+          <button
+            type="button"
+            id="theme-toggle"
+            class="btn btn-outline"
+            aria-pressed="false"
+          >
+            Dark Mode
+          </button>
+          <button type="button" id="open-modal-btn" class="btn btn-primary">
+            Workshop Info
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <div
+      id="live-announcer"
+      class="sr-only"
+      role="status"
+      aria-live="polite"
+      aria-atomic="true"
+    ></div>
+
+    <main id="main-content" class="container" tabindex="-1">
+      <section class="hero card" aria-labelledby="hero-title">
+        <div class="hero-grid">
+          <div>
+            <h1 id="hero-title">Frontend Engineering Workshops by Sireesha</h1>
+            <p class="lead">
+              Hands-on weekend sessions covering modern CSS layout systems,
+              scalable JavaScript modules, webpack build optimization, and
+              production UI craftsmanship.
+            </p>
+          </div>
+
+          <figure class="hero-figure">
+            <svg
+              width="96"
+              height="96"
+              viewBox="0 0 96 96"
+              role="img"
+              aria-labelledby="cohort-title cohort-desc"
+            >
+              <title id="cohort-title">2026 Cohort Seal</title>
+              <desc id="cohort-desc">
+                Blue circular cohort seal with a white checkmark indicating live registration is open.
+              </desc>
+              <circle cx="48" cy="48" r="44" fill="#1d4ed8" />
+              <path
+                d="M31 49l11 11 23-24"
+                fill="none"
+                stroke="#ffffff"
+                stroke-width="7"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+            </svg>
+            <figcaption>2026 Cohort Open</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <!-- Schedule Section (Tablist under the hood) -->
+      <section id="schedule" class="section card" aria-labelledby="schedule-heading">
+        <h2 id="schedule-heading">Workshop Schedule</h2>
+        <p class="hint">
+          Browse the three-day curriculum led by Sireesha.
+        </p>
+
+        <div class="tablist" role="tablist" aria-label="Workshop days">
+          <button
+            type="button"
+            role="tab"
+            id="tab-day1"
+            aria-selected="true"
+            aria-controls="panel-day1"
+            tabindex="0"
+          >
+            Day 1: Modern CSS
+          </button>
+          <button
+            type="button"
+            role="tab"
+            id="tab-day2"
+            aria-selected="false"
+            aria-controls="panel-day2"
+            tabindex="-1"
+          >
+            Day 2: JS &amp; Webpack
+          </button>
+          <button
+            type="button"
+            role="tab"
+            id="tab-day3"
+            aria-selected="false"
+            aria-controls="panel-day3"
+            tabindex="-1"
+          >
+            Day 3: Live Capstone
+          </button>
+        </div>
+
+        <div
+          id="panel-day1"
+          role="tabpanel"
+          aria-labelledby="tab-day1"
+          tabindex="0"
+          class="tabpanel"
+        >
+          <h3>Responsive Layouts, Design Tokens &amp; Motion</h3>
+          <p>
+            Build clean multi-device interfaces using Flexbox, CSS Grid, custom
+            properties, and smooth keyframe transitions with Sireesha.
+          </p>
+        </div>
+
+        <div
+          id="panel-day2"
+          role="tabpanel"
+          aria-labelledby="tab-day2"
+          tabindex="0"
+          class="tabpanel"
+          hidden
+        >
+          <h3>Modular JavaScript &amp; Production Bundling</h3>
+          <p>
+            Organize ES modules, configure Webpack loaders and plugins, and
+            optimize bundle output for fast real-world page loads.
+          </p>
+        </div>
+
+        <div
+          id="panel-day3"
+          role="tabpanel"
+          aria-labelledby="tab-day3"
+          tabindex="0"
+          class="tabpanel"
+          hidden
+        >
+          <h3>End-to-End Portfolio Build &amp; Code Review</h3>
+          <p>
+            Ship a polished web application from scratch with live feedback,
+            Git workflow best practices, and deployment walkthroughs.
+          </p>
+        </div>
+      </section>
+
+      <!-- FAQ Section (Accordion under the hood) -->
+      <section id="faq" class="section card" aria-labelledby="faq-heading">
+        <h2 id="faq-heading">Frequently Asked Questions</h2>
+
+        <div class="accordion">
+          <div class="accordion-item">
+            <h3>
+              <button
+                type="button"
+                class="accordion-trigger"
+                aria-expanded="true"
+                aria-controls="faq-1"
+                id="faq-btn-1"
+              >
+                <span>Do I need prior framework experience before joining?</span>
+                <span class="accordion-icon" aria-hidden="true">-</span>
+              </button>
+            </h3>
+            <div id="faq-1" class="accordion-panel" role="region" aria-labelledby="faq-btn-1">
+              <p>
+                Basic familiarity with HTML, CSS, and JavaScript fundamentals is
+                enough. Every workshop builds concepts step by step.
+              </p>
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <h3>
+              <button
+                type="button"
+                class="accordion-trigger"
+                aria-expanded="false"
+                aria-controls="faq-2"
+                id="faq-btn-2"
+              >
+                <span>Will session recordings and starter code be shared?</span>
+                <span class="accordion-icon" aria-hidden="true">+</span>
+              </button>
+            </h3>
+            <div
+              id="faq-2"
+              class="accordion-panel"
+              role="region"
+              aria-labelledby="faq-btn-2"
+              hidden
+            >
+              <p>
+                Yes. All registered participants receive GitHub repository access,
+                exercise templates, and full session recordings after each day.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Registration Form -->
+      <section id="register" class="section card" aria-labelledby="register-heading">
+        <h2 id="register-heading">Reserve Your Seat</h2>
+        <p class="hint">
+          Complete the form below and Sireesha's team will send your cohort invite.
+        </p>
+
+        <div id="form-status" class="status-banner" role="status" aria-live="polite" hidden></div>
+
+        <form id="registration-form" novalidate>
+          <div class="field">
+            <label for="full-name">
+              Full Name <span aria-hidden="true">*</span>
+            </label>
+            <input
+              type="text"
+              id="full-name"
+              name="fullName"
+              autocomplete="name"
+              aria-required="true"
+              aria-describedby="name-hint name-error"
+            />
+            <small id="name-hint" class="hint">Enter your full name (minimum 2 characters).</small>
+            <p id="name-error" class="error-text" role="alert" hidden></p>
+          </div>
+
+          <div class="field">
+            <label for="email-address">
+              Email Address <span aria-hidden="true">*</span>
+            </label>
+            <input
+              type="email"
+              id="email-address"
+              name="email"
+              autocomplete="email"
+              aria-required="true"
+              aria-describedby="email-hint email-error"
+            />
+            <small id="email-hint" class="hint">Example: sireesha@example.com</small>
+            <p id="email-error" class="error-text" role="alert" hidden></p>
+          </div>
+
+          <fieldset class="fieldset">
+            <legend>Preferred Session Batch</legend>
+            <label class="radio-option">
+              <input type="radio" name="batch" value="Morning Cohort (10:00 AM IST)" checked />
+              <span>Morning Cohort (10:00 AM IST)</span>
+            </label>
+            <label class="radio-option">
+              <input type="radio" name="batch" value="Evening Cohort (7:00 PM IST)" />
+              <span>Evening Cohort (7:00 PM IST)</span>
+            </label>
+            <label class="radio-option">
+              <input type="radio" name="batch" value="Weekend Intensive" />
+              <span>Weekend Intensive</span>
+            </label>
+          </fieldset>
+
+          <button type="submit" class="btn btn-primary">Confirm Registration</button>
+        </form>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <p>&copy; 2026 <strong>Sireesha Academy</strong>. All rights reserved.</p>
+      </div>
+    </footer>
+
+    <!-- Workshop Details Modal -->
+    <dialog
+      id="info-modal"
+      class="modal"
+      aria-labelledby="modal-title"
+      aria-describedby="modal-desc"
+    >
+      <div class="modal-header">
+        <h2 id="modal-title">Workshop Highlights</h2>
+        <button
+          type="button"
+          id="close-modal-btn"
+          class="btn btn-outline"
+          aria-label="Close workshop highlights dialog"
+        >
+          Close
+        </button>
+      </div>
+      <p id="modal-desc">
+        Everything included when you join Sireesha's upcoming 3-day cohort:
+      </p>
+      <ul class="checklist">
+        <li>Live interactive coding sessions with Sireesha</li>
+        <li>GitHub starter repositories &amp; solution walkthroughs</li>
+        <li>1-on-1 project review during the capstone day</li>
+        <li>Certificate of completion</li>
+      </ul>
+    </dialog>
+
+    <script src="app.js"></script>
+  </body>
+</html>
